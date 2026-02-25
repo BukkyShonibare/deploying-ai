@@ -1,0 +1,32 @@
+[
+  {
+    "id": "policy_1",
+    "title": "Youth Employment Initiative in Nigeria",
+    "content": "Nigeria has implemented a national youth employment initiative focused on vocational training, digital skills acquisition, and small business grants. The policy aims to reduce youth unemployment by equipping young people with market-relevant skills and providing financial support for entrepreneurship."
+  },
+  {
+    "id": "policy_2",
+    "title": "Renewable Energy Expansion in Kenya",
+    "content": "Kenya has prioritized renewable energy development, particularly geothermal and wind power. The policy framework encourages private sector investment and aims to increase access to affordable and sustainable electricity across rural communities."
+  },
+  {
+    "id": "policy_3",
+    "title": "Digital Identity Program in Rwanda",
+    "content": "Rwanda’s digital identity program seeks to provide citizens with secure and verifiable digital identification. This system enhances access to public services, financial inclusion, and e-governance platforms."
+  },
+  {
+    "id": "policy_4",
+    "title": "Healthcare Access Reform in Ghana",
+    "content": "Ghana has reformed its national health insurance system to expand healthcare access. The policy includes increased funding for primary healthcare facilities and improved maternal and child health services."
+  },
+  {
+    "id": "policy_5",
+    "title": "Climate Resilience Strategy in Senegal",
+    "content": "Senegal’s climate resilience strategy focuses on coastal protection, sustainable agriculture, and disaster preparedness. The initiative aims to mitigate the impact of climate change on vulnerable communities."
+  },
+  {
+    "id": "policy_6",
+    "title": "Women’s Economic Empowerment in Sierra Leone",
+    "content": "Sierra Leone has introduced policies to support women entrepreneurs through microfinance programs, legal reforms, and access to business training. The initiative aims to close gender gaps in economic participation."
+  }
+]
